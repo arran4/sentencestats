@@ -1,0 +1,14 @@
+-- config.json --
+{
+  "license": "MIT",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "ebuild-binary": {
+      "category": "app-text"
+    }
+  }
+}
+-- adoption-blockers.txt --
+Validate root executable, GoReleaser metadata and existing 386/Linux variants. Windows archives currently tar.gz; enable zip on future release if supported. Wire draft upload and legacy tap handover.

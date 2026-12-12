@@ -1,0 +1,12 @@
+-- config.json --
+{
+  "license": "MIT",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "ebuild-binary": {
+      "category": "app-text"
+    }
+  }
+}

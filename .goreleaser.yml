@@ -13,7 +13,10 @@ builds:
       - CGO_ENABLED=0
 
 archives:
-  -
+  - formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip, tar.gz]
     files:
       - LICENSE
       - README.md
@@ -28,7 +31,7 @@ nfpms:
     homepage: https://github.com/arran4/
     maintainer: arran4 <arran4@users.noreply.github.com>
     description: Sentence Stats is a Go tool for visualizing character and character pair frequencies in sentences.
-    license: BSD-3-Clause
+    license: MIT
     formats:
       - deb
       - rpm
